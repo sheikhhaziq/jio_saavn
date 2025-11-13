@@ -1,0 +1,20 @@
+name: jio_saavn
+description: A starting point for Dart libraries or applications.
+version: 1.0.0
+publish_to: none
+# repository: https://github.com/my_org/my_repo
+
+environment:
+  sdk: ^3.9.2
+
+# Add regular dependencies here.
+dependencies:
+  dart_des: ^1.0.2
+  dio: ^5.9.0
+  serialize_enum: ^0.1.4
+  gyawun_shared:
+    path: ../gyawun_shared
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
