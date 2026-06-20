@@ -13,7 +13,8 @@ dependencies:
   dio: ^5.9.0
   serialize_enum: ^0.1.4
   gyawun_shared:
-    path: ../gyawun_shared
+    git:
+      url: https://github.com/sheikhhaziq/gyawun_shared.git
 
 dev_dependencies:
   lints: ^6.0.0
